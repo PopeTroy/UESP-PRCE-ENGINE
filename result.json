@@ -1,10 +1,10 @@
 {
     "status": "RESONANT",
-    "timestamp": "1796039308",
-    "subject": "South Africa ",
-    "node": "SAN JOSE_US",
+    "timestamp": "1796039697",
+    "subject": "GAZA",
+    "node": "CHICAGO_US",
     "distance": 144000,
-    "shi": 77.1,
-    "tti": 89.1,
-    "assessment": "ANALYSIS: Intermittent energy infrastructure and regulatory throughput create moderate systemic friction in South Africa, balanced by skilled human capital. RESOLUTION: Modular energy resilience protocols and regulatory streamlining. DISPATCH: Creative, Technical, Operational, Labor, Intellectual -> Global Avenues."
+    "shi": 0.0,
+    "tti": 0.0,
+    "assessment": "GLOBAL_PIERCE_SUCCESSFUL"
 }
