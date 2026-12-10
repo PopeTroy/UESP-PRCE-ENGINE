@@ -1,10 +1,10 @@
 {
     "status": "RESONANT",
-    "timestamp": "1796906958",
-    "subject": "Johannesburg ",
-    "node": "CHICAGO_US",
+    "timestamp": "1796907520",
+    "subject": "Beirut, Lebanon",
+    "node": "ASHBURN_US",
     "distance": 144000,
-    "shi": 55.0,
-    "tti": 80.0,
-    "assessment": "ANALYSIS: Johannesburg exhibits medium systemic friction from urban infrastructure gaps and service delivery backlogs, quantified by SHI = (85 - 30) / 1.0 = 55.0, indicating moderate strategic viability. RESOLUTION: Protocol deployment targets friction mitigation via integrated infrastructure investment and policy realignment, achieving TTI = (65 / 65) * 80 = 80.0, aligned deployment potential. DISPATCH: Creative (urban innovation & design thinking) -> Sustainable Urban Development Avenues; Technical (smart infrastructure & ICT) -> African Digital Transformation; Operational (logistics & service coordination) -> Public-Private Partnership; Labor (skilled workforce development) -> Labor Market Uplift; Intellectual (policy & strategic analysis) -> Global Governance & Urban Planning Avenues."
+    "shi": 50.0,
+    "tti": 81.25,
+    "assessment": "ANALYSIS: Beirut's systemic friction rooted in regulatory gridlock, infrastructure decay, and capital flight (65/100 localized friction). RESOLUTION: Protocol-driven friction mitigation via phased infrastructure stabilization, digital resilience mapping, and governance decentralization. DISPATCH: Creative -> Media & Narrative Avenues; Technical -> Renewable Energy & Smart Grid Systems; Operational -> Logistics & Supply Chain Reboot; Labor -> Workforce Upskilling & Reconstruction Teams; Intellectual -> Policy Reform & International Governance Frameworks -> Global Avenues: UN Development, EU Reconstruction Funds, GCC Tech Partnerships."
 }
